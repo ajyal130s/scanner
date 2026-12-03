@@ -2,7 +2,7 @@
 
 # 📄 Ajyal Scanner — Smart Desktop Document Scanner for Windows
 
-A native Windows desktop application that turns scanner pages, phone photos and PDFs into clean, straightened, print-ready documents. Version **2.3.0**(soon) runs on a rebuilt Tauri shell with a dedicated scanner engine and a local processing service — fast, offline by default, and fully bilingual.
+A native Windows desktop application that turns scanner pages, phone photos and PDFs into clean, straightened, print-ready documents. Version **2.3.0** runs on a rebuilt Tauri shell with a dedicated scanner engine and a local processing service — fast, offline by default, and fully bilingual.
 
 🌐 **Official Website:** [ajyalscanner.netlify.app](https://ajyalscanner.netlify.app)
 
