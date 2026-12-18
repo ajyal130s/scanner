@@ -94,6 +94,47 @@ Fine-tune **contrast, brightness, text sharpening, denoise, block size, and thre
 
 ---
 
+## 📸 Screenshots
+
+<div align="center">
+
+### 📱 Main Workspace
+| Main Workspace (Screen 1) | Main Workspace (Screen 2) |
+|:---:|:---:|
+| <img width="1366" height="768" alt="Screenshot (435)" src="https://github.com/user-attachments/assets/8198d057-93f5-46ab-b09f-13ed53bda9bf" /> | <img width="1366" height="768" alt="Screenshot (436)" src="https://github.com/user-attachments/assets/9d3ab392-0125-43b0-857a-54eb9f9aba03" /> |
+
+<br>
+
+### 🌐 Wi-Fi Sharing
+| Wi-Fi Sharing (Screen 1) | Wi-Fi Sharing (Screen 2) |
+|:---:|:---:|
+| <img width="1366" height="768" alt="Screenshot (440)" src="https://github.com/user-attachments/assets/e9fb48a0-9ea2-49f5-b8ad-557447db9b24" /> | <img width="1080" height="2160" alt="scanned_page_13" src="https://github.com/user-attachments/assets/6b555365-ddfb-44ec-99cb-e71a6f3bfe1a" /> |
+
+<br>
+
+### 🎨 New Mode (Preserve Colors)
+| Color Preservation (Screen 1) | Color Preservation (Screen 2) |
+|:---:|:---:|
+| <img width="1366" height="768" alt="Screenshot (443)" src="https://github.com/user-attachments/assets/a522097b-cc8e-4abe-a206-0112e8ccfcda" /> | <img width="1366" height="768" alt="Screenshot (442)" src="https://github.com/user-attachments/assets/6036dc70-cd80-4de7-9d34-b24de956af06" /> |
+
+<br>
+
+### 🖨️ Print Settings & ⚙️ Scanner Settings
+| Print Settings | Scanner Settings |
+|:---:|:---:|
+| <img width="1366" height="768" alt="Screenshot (441)" src="https://github.com/user-attachments/assets/62feae70-ab04-45ee-851b-d45691b2e542" /> | <img width="1366" height="768" alt="Screenshot (439)" src="https://github.com/user-attachments/assets/84d22f23-7365-45c9-b38d-7e3987c71d20" /> |
+
+<br>
+
+### 🗂️ Organize Pages
+| Organize Pages |
+|:---:|
+| <img width="1366" height="768" alt="Screenshot (438)" src="https://github.com/user-attachments/assets/9e0c9b1e-0fdd-42f6-b8df-a6a93d0d9943" /> |
+
+</div>
+
+---
+
 ## 🆕 Highlights in v2.3.0
 
 - **Rebuilt native Windows workspace** for instant startup and smoother performance on large documents.
